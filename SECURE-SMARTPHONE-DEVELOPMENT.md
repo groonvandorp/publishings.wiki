@@ -1,1 +1,8 @@
 Welome to the ressources page of SECURE SMARTPHONE DEVELOPMENT
+
+# Correlation between OWASP MASVS 2.0 and ENISA SMARTPHONE SECURE DEVELOPMENT GUIDELINE
+
+
+
+
+# Correlation between NIST SP-810 163 - Mobile App Vetting and ENISA SMARTPHONE SECURE DEVELOPMENT GUIDELINE

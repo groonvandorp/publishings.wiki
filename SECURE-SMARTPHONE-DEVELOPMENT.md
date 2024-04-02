@@ -1,0 +1,1 @@
+Welome to the ressources page of SECURE SMARTPHONE DEVELOPMENT
